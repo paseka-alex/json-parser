@@ -1,0 +1,21 @@
+[
+  {
+    "OrderID": 123,
+    "Client": "Ivanov",
+    "Products": [
+      {"Name": "Apple", "Qty": 2},
+      {"Name": "Banana", "Qty": 1},
+      {"Name": "Orange", "Qty": 3}
+    ],
+    "Total": 150.00
+  },
+  {
+    "OrderID": 124,
+    "Client": "Petrov",
+    "Products": [
+      {"Name": "Milk", "Qty": 1},
+      {"Name": "Bread", "Qty": 2}
+    ],
+    "Total": 80.50
+  }
+]
